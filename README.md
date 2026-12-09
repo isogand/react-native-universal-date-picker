@@ -412,8 +412,8 @@ Tap the month title in the header to jump to another month or year. Months outsi
 
 ### Labels
 
-`placeholder`, `departure`, `return`, `chooseReturn`, `previousMonth`, `nextMonth`, `confirm`, `cancel`.
-`departure` / `return` are the start / end captions of the range summary, and `chooseReturn` is shown until an end date is picked.
+`placeholder`, `startDate`, `endDate`, `chooseEndDate`, `previousMonth`, `nextMonth`, `confirm`, `cancel`.
+`startDate` / `endDate` are the start / end captions of the range summary, and `chooseEndDate` is shown until an end date is picked.
 
 ### Colors
 
